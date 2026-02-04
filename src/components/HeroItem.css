@@ -1,0 +1,7 @@
+.heroSwiper1 .swiper-slide img {
+  width: 1300px !important;
+  height: 500px !important;
+  object-fit: cover !important;
+  border-radius: 20px;
+  transition: transform 0.5s ease;
+}
